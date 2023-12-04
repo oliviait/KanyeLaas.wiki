@@ -1,1 +1,1 @@
-Siin on KanyeLääs repositooriumi wiki.
+Siin repositooriumis asub veebileht, mille eesmärgiks on tutvustada Kanye Westi elu, muusikat ja ka skandaale. Leht on valmistatud Tartu Ülikooli Informaatika õppekava õppeaine Sissejuhatus erialasse raames. Loojateks on esimese kursuse tudengid Olivia Tennisberg, Diana Tull ja Laura Lall. Olivia tegeles eluloo, Diana muusika ning Laura skandaalide lehega. Kõigi ülesanded jagunesid võrdselt, et tuua teieni meie veebileht.
